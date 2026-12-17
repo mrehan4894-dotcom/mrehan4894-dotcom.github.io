@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Solid State by HTML5 UP</title>
+		<title>Mohammed Rehan Sheikh | Applied Mechatronics Portfolio</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -19,7 +19,7 @@
 
 				<!-- Header -->
 					<header id="header" class="alt">
-						<h1><a href="index.html">Solid State</a></h1>
+						<h1><a href="index.html">Mohammed Rehan Sheikh</a></h1>
 						<nav>
 							<a href="#menu">Menu</a>
 						</nav>
@@ -31,10 +31,10 @@
 							<h2>Menu</h2>
 							<ul class="links">
 								<li><a href="index.html">Home</a></li>
-								<li><a href="generic.html">Generic</a></li>
-								<li><a href="elements.html">Elements</a></li>
-								<li><a href="#">Log In</a></li>
-								<li><a href="#">Sign Up</a></li>
+								<li><a href="#one">Project Overview</a></li>
+								<li><a href="#two">Live Telemetry</a></li>
+								<li><a href="#three">Fault &amp; Recovery</a></li>
+								<li><a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" target="_blank">GitHub Repository</a></li>
 							</ul>
 							<a href="#" class="close">Close</a>
 						</div>
@@ -43,9 +43,10 @@
 				<!-- Banner -->
 					<section id="banner">
 						<div class="inner">
-							<div class="logo"><span class="icon fa-gem"></span></div>
-							<h2>This is Solid State</h2>
-							<p>Another free + fully responsive site template by <a href="http://html5up.net">HTML5 UP</a></p>
+							<div class="logo"><span class="icon solid fa-microchip"></span></div>
+							<h2>Mohammed Rehan Sheikh</h2>
+							<p>Applied Mechatronic Systems &mdash; SRH University<br />
+							BST-AMS-09 Advanced Programming Portfolio</p>
 						</div>
 					</section>
 
@@ -55,11 +56,24 @@
 						<!-- One -->
 							<section id="one" class="wrapper spotlight style1">
 								<div class="inner">
-									<a href="#" class="image"><img src="images/pic01.jpg" alt="" /></a>
+									<a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" class="image" target="_blank">
+										<img src="images/02_hmi_stopped_and_rejection.png" alt="Flashlight Production Line HMI showing stopped state and rejection log" />
+									</a>
 									<div class="content">
-										<h2 class="major">Magna arcu feugiat</h2>
-										<p>Lorem ipsum dolor sit amet, etiam lorem adipiscing elit. Cras turpis ante, nullam sit amet turpis non, sollicitudin posuere urna. Mauris id tellus arcu. Nunc vehicula id nulla dignissim dapibus. Nullam ultrices, neque et faucibus viverra, ex nulla cursus.</p>
-										<a href="#" class="special">Learn more</a>
+										<h2 class="major">Simulated LED Flashlight Production Line</h2>
+										<p>
+											For the BST-AMS-09 Advanced Programming module at SRH University, I developed a
+											simulated 4-stage LED flashlight assembly line covering aluminum body loading,
+											LED head and reflector threading, battery cell insertion, and tail-cap sealing
+											with optical quality control.
+										</p>
+										<p>
+											The operator HMI is built with Python and Tkinter, providing real-time
+											start/stop/reset controls, live cycle tracking, and unit-level quality inspection
+											logging with explicit rejection reasons such as <code>HEAD_TORQUE_OUT_OF_RANGE</code>
+											and <code>LED_CURRENT_FAIL</code>.
+										</p>
+										<a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" class="special" target="_blank">View Source Code</a>
 									</div>
 								</div>
 							</section>
@@ -67,11 +81,22 @@
 						<!-- Two -->
 							<section id="two" class="wrapper alt spotlight style2">
 								<div class="inner">
-									<a href="#" class="image"><img src="images/pic02.jpg" alt="" /></a>
+									<a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" class="image" target="_blank">
+										<img src="images/04_grafana_dashboard.png" alt="Grafana live telemetry dashboard" />
+									</a>
 									<div class="content">
-										<h2 class="major">Tempus adipiscing</h2>
-										<p>Lorem ipsum dolor sit amet, etiam lorem adipiscing elit. Cras turpis ante, nullam sit amet turpis non, sollicitudin posuere urna. Mauris id tellus arcu. Nunc vehicula id nulla dignissim dapibus. Nullam ultrices, neque et faucibus viverra, ex nulla cursus.</p>
-										<a href="#" class="special">Learn more</a>
+										<h2 class="major">InfluxDB &amp; Grafana Live Telemetry</h2>
+										<p>
+											All process telemetry and inspection outcomes are streamed in real time to
+											InfluxDB v2.7 and visualized in Grafana 11.1.0, both orchestrated via Docker
+											Compose with auto-provisioned datasources and dashboards.
+										</p>
+										<p>
+											The dashboard monitors station temperature, LED test current, machine state codes
+											(<code>IDLE</code>, <code>RUNNING</code>, <code>STOPPED</code>, <code>FAULT</code>),
+											and cumulative accepted versus rejected unit counters.
+										</p>
+										<a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" class="special" target="_blank">Explore Repository</a>
 									</div>
 								</div>
 							</section>
@@ -79,11 +104,19 @@
 						<!-- Three -->
 							<section id="three" class="wrapper spotlight style3">
 								<div class="inner">
-									<a href="#" class="image"><img src="images/pic03.jpg" alt="" /></a>
+									<a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" class="image" target="_blank">
+										<img src="images/03_hmi_fault_state.png" alt="HMI displaying actuator jam fault banner" />
+									</a>
 									<div class="content">
-										<h2 class="major">Nullam dignissim</h2>
-										<p>Lorem ipsum dolor sit amet, etiam lorem adipiscing elit. Cras turpis ante, nullam sit amet turpis non, sollicitudin posuere urna. Mauris id tellus arcu. Nunc vehicula id nulla dignissim dapibus. Nullam ultrices, neque et faucibus viverra, ex nulla cursus.</p>
-										<a href="#" class="special">Learn more</a>
+										<h2 class="major">Fault Injection &amp; Outage Resilience</h2>
+										<p>
+											To verify reliability, the system includes deterministic fault injection
+											(actuator jam simulation at Stage 2) with explicit operator reset recovery, as
+											well as automated database outage testing. When InfluxDB goes offline, the HMI
+											remains responsive and automatically resumes writing telemetry once the database
+											recovers.
+										</p>
+										<a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" class="special" target="_blank">See Evidence &amp; Code</a>
 									</div>
 								</div>
 							</section>
@@ -91,36 +124,28 @@
 						<!-- Four -->
 							<section id="four" class="wrapper alt style1">
 								<div class="inner">
-									<h2 class="major">Vitae phasellus</h2>
-									<p>Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce tincidunt, nisl eget mattis egestas, purus ipsum consequat orci, sit amet lobortis lorem lacus in tellus. Sed ac elementum arcu. Quisque placerat auctor laoreet.</p>
+									<h2 class="major">System Architecture &amp; Tech Stack</h2>
+									<p>Key components integrated into the Flashlight Production Line project:</p>
 									<section class="features">
 										<article>
-											<a href="#" class="image"><img src="images/pic04.jpg" alt="" /></a>
-											<h3 class="major">Sed feugiat lorem</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
+											<h3 class="major">Python &amp; Tkinter HMI</h3>
+											<p>Real-time operator interface for controlling production states, injecting faults, forcing defects, and inspecting live unit pass/reject logs.</p>
 										</article>
 										<article>
-											<a href="#" class="image"><img src="images/pic05.jpg" alt="" /></a>
-											<h3 class="major">Nisl placerat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
+											<h3 class="major">InfluxDB v2.7</h3>
+											<p>Time-series database storing station telemetry, state transitions, and tagged quality inspection outcomes inside Docker.</p>
 										</article>
 										<article>
-											<a href="#" class="image"><img src="images/pic06.jpg" alt="" /></a>
-											<h3 class="major">Ante fermentum</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
+											<h3 class="major">Grafana 11.1.0</h3>
+											<p>Auto-provisioned monitoring dashboards displaying temperature curves, LED test currents, state codes, and production counters.</p>
 										</article>
 										<article>
-											<a href="#" class="image"><img src="images/pic07.jpg" alt="" /></a>
-											<h3 class="major">Fusce consequat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
+											<h3 class="major">Docker Compose &amp; Git</h3>
+											<p>Reproducible multi-container orchestration with environment-based configuration (<code>.env.example</code>) and version-controlled test evidence.</p>
 										</article>
 									</section>
 									<ul class="actions">
-										<li><a href="#" class="button">Browse All</a></li>
+										<li><a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" class="button" target="_blank">Visit GitHub Repository</a></li>
 									</ul>
 								</div>
 							</section>
@@ -130,41 +155,15 @@
 				<!-- Footer -->
 					<section id="footer">
 						<div class="inner">
-							<h2 class="major">Get in touch</h2>
-							<p>Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce tincidunt, nisl eget mattis egestas, purus ipsum consequat orci, sit amet lobortis lorem lacus in tellus. Sed ac elementum arcu. Quisque placerat auctor laoreet.</p>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="email" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="4"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
+							<h2 class="major">Contact &amp; Links</h2>
 							<ul class="contact">
-								<li class="icon solid fa-home">
-									Untitled Inc<br />
-									1234 Somewhere Road Suite #2894<br />
-									Nashville, TN 00000-0000
-								</li>
-								<li class="icon solid fa-phone">(000) 000-0000</li>
-								<li class="icon solid fa-envelope"><a href="#">information@untitled.tld</a></li>
-								<li class="icon brands fa-twitter"><a href="#">twitter.com/untitled-tld</a></li>
-								<li class="icon brands fa-facebook-f"><a href="#">facebook.com/untitled-tld</a></li>
-								<li class="icon brands fa-instagram"><a href="#">instagram.com/untitled-tld</a></li>
+								<li class="icon solid fa-user">Mohammed Rehan Sheikh &mdash; Student ID: 100009000</li>
+								<li class="icon solid fa-graduation-cap">Applied Mechatronic Systems, SRH University (Berlin)</li>
+								<li class="icon brands fa-github"><a href="https://github.com/mrehan4894-dotcom" target="_blank">github.com/mrehan4894-dotcom</a></li>
+								<li class="icon solid fa-code-branch"><a href="https://github.com/mrehan4894-dotcom/FlashlightProductionLine" target="_blank">FlashlightProductionLine Repository</a></li>
 							</ul>
 							<ul class="copyright">
-								<li>&copy; Untitled Inc. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+								<li>&copy; 2026 Mohammed Rehan Sheikh. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 							</ul>
 						</div>
 					</section>
